@@ -1,0 +1,31 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    width: 1000px;
+    height: 600px;
+      display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 100px 60px 100px 60px;
+   box-shadow: 20px black 2px ;
+   text-align: center;
+   
+   
+}
+.ota{
+    width: 400px;
+    height: 600px;
+   background-color: white;
+  
+    
+}
+.sar {
+    color: deeppink;
+}
+img{
+    width: 400px;
+    height: 200px;
+}
